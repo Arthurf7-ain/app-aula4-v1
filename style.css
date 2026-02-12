@@ -1,11 +1,13 @@
 body {
     font-family: Arial, Helvetica, sans-serif;
     padding: 24px;
+    background-color: #000000;
+    color: aqua;
 }
 .card {
     max-width: 420px;
     padding: 18px;
-    border: 1px solid #ddd;
+    border: 1px solid #000000;
     border-radius: 12px;
 }
 
